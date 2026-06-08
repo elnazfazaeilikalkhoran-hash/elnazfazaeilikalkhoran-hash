@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Elnaz 👋
 
-<!--
-**elnazfazaeilikalkhoran-hash/elnazfazaeilikalkhoran-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Science Engineering student interested in Machine Learning, Artificial Intelligence, and Data Analytics.
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- SQL
+- Machine Learning
+- Data Visualization
+- Power BI
+- Tableau
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+- Deep Learning
+- Git and GitHub
+- Real-world data analysis projects
+
+## Interests
+- Artificial Intelligence
+- Data Science
+- Data Analytics
+- Machine Learning
+
+## Connect with me
+- LinkedIn: ## Connect with me
+- LinkedIn: https://www.linkedin.com/in/elnaz-fazaeilikalkhoran-840890286
