@@ -1,26 +1,16 @@
 # Hi, I'm Elnaz 👋
 
-I'm a Data Science Engineering student interested in Machine Learning, Artificial Intelligence, and Data Analytics.
+MSc student in **Data Science and Engineering** at Politecnico di Torino, with a background in Computer Engineering and several years as a pharmaceutical medical representative in Tehran.
 
-## Skills
-- Python
-- SQL
-- Machine Learning
-- Data Visualization
-- Power BI
-- Tableau
+I work at the intersection of **healthcare data and machine learning** — pharmacovigilance, pharmaceutical demand forecasting, and clinical data — alongside general ML projects in computer vision and credit risk.
 
-## Currently learning
-- Deep Learning
-- Git and GitHub
-- Real-world data analysis projects
+## Projects
+- **FAERS Pharmacovigilance Analysis** — FDA adverse-event reports via openFDA API; Random Forest, 85.4% accuracy, 95% serious-case recall
+- **Pharmaceutical Demand Forecasting** — time-series forecasting with lag features and Gradient Boosting
+- **Credit Default Prediction** — leakage-aware classification pipeline, Macro F1 evaluation
+- **Anomaly Segmentation for Autonomous Driving** — ERFNet / EoMT-DINOv2 on Cityscapes
 
-## Interests
-- Artificial Intelligence
-- Data Science
-- Data Analytics
-- Machine Learning
+## Tools
+Python · Pandas · NumPy · Scikit-learn · Statsmodels · Matplotlib · Git/GitHub
 
-## Connect with me
-- LinkedIn: ## Connect with me
-- LinkedIn: https://www.linkedin.com/in/elnaz-fazaeilikalkhoran-840890286
+📍 Turin, Italy · Open to Data Science / ML internships in Europe and remote
